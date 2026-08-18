@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rose Mary Bakery</title>
+  <script type="module" src="script.js"></script>
+
+  <!-- External CDN JS library (e.g., Materialize JS) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  
+  <!-- Google Fonts & Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  
+  <!-- Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar-fixed">
+    <nav class="pink lighten-3">
+      <div class="nav-wrapper container">
+        <a href="#home" class="brand-logo bold">Rose Mary Bakery</a>
+        <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+        <ul class="right hide-on-med-and-down">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#order">Order Now</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Mobile Navigation -->
+  <ul class="sidenav" id="mobile-demo">
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#order">Order Now</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- Hero Section -->
+  <div id="home" class="section center-align pink lighten-5" style="padding: 60px 0;">
+    <div class="container">
+      <h2 class="pink-text text-darken-2">Freshly Baked Daily</h2>
+      <p class="flow-text grey-text text-darken-2">Handcrafted artisan breads, delicate pastries, and custom cakes made with passion.</p>
+      <a href="#menu" class="btn-large waves-effect waves-light pink lighten-1">Explore Menu</a>
+    </div>
+  </div>
+
+  <!-- About Us Section -->
+  <div id="about" class="section container" style="padding: 40px 0;">
+    <div class="row valign-wrapper">
+      <div class="col s12 m6">
+        <h4 class="pink-text text-darken-2">About Rose Mary Bakery</h4>
+        <p class="grey-text text-darken-1">At Rose Mary Bakery, we believe every day deserves a little sweetness. Founded with a passion for traditional baking techniques and wholesome ingredients, we prepare fresh treats every morning to bring delight to our community.</p>
+      </div>
+      <div class="col s12 m6 center-align">
+        <img class="responsive-img round-img z-depth-1" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Bakery counter with fresh pastries">
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Menu Section -->
+  <div id="menu" class="section container" style="padding: 40px 0;">
+    <h4 class="center-align pink-text text-darken-2" style="margin-bottom: 30px;">Our Favorites</h4>
+    <div class="row">
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=80" alt="Butter Croissants">
+            <span class="card-title bold">Butter Croissant</span>
+          </div>
+          <div class="card-content">
+            <p>Flaky, buttery, layered croissants baked fresh every morning.</p>
+            <p class="pink-text text-darken-2 bold" style="margin-top: 10px;">$3.50</p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Chocolate Cake">
+            <span class="card-title bold">Signature Cake</span>
+          </div>
+          <div class="card-content">
+            <p>Rich chocolate sponge layered with smooth ganache frosting.</p>
+            <p class="pink-text text-darken-2 bold" style="margin-top: 10px;">$28.00</p>
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=80" alt="Cupcakes">
+            <span class="card-title bold">Berry Cupcake</span>
+          </div>
+          <div class="card-content">
+            <p>Vanilla bean cupcake topped with fresh strawberry cream cheese frosting.</p>
+            <p class="pink-text text-darken-2 bold" style="margin-top: 10px;">$4.00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Order Section -->
+  <div id="order" class="section pink lighten-5" style="padding: 40px 0;">
+    <div class="container">
+      <h4 class="center-align pink-text text-darken-2">Place an Order</h4>
+      <div class="row">
+        <form class="col s12 m8 offset-m2" id="orderForm">
+          <div class="input-field">
+            <i class="material-icons prefix">account_circle</i>
+            <input id="name" type="text" class="validate" required>
+            <label for="name">Your Name</label>
+          </div>
+          <div class="input-field">
+            <i class="material-icons prefix">shopping_basket</i>
+            <select id="item" required class="browser-default" style="margin-left: 45px; width: calc(100% - 45px); padding: 8px; border-color: #e0e0e0; margin-bottom: 20px;">
+              <option value="" disabled selected>Select Item</option>
+              <option value="Butter Croissant">Butter Croissant ($3.50)</option>
+              <option value="Signature Cake">Signature Cake ($28.00)</option>
+              <option value="Berry Cupcake">Berry Cupcake ($4.00)</option>
+            </select>
+          </div>
+          <div class="input-field">
+            <i class="material-icons prefix">format_list_numbered</i>
+            <input id="quantity" type="number" min="1" value="1" class="validate" required>
+            <label for="quantity">Quantity</label>
+          </div>
+          <div class="center-align">
+            <button class="btn btn-large waves-effect waves-light pink lighten-1" type="submit">Submit Order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div id="contact" class="section container" style="padding: 40px 0;">
+    <h4 class="center-align pink-text text-darken-2">Visit & Contact Us</h4>
+    <div class="row center-align" style="margin-top: 30px;">
+      <div class="col s12 m4">
+        <i class="material-icons large pink-text text-lighten-2">location_on</i>
+        <p class="bold">Address</p>
+        <p>325 Bakery Lane, Sweet City</p>
+      </div>
+      <div class="col s12 m4">
+        <i class="material-icons large pink-text text-lighten-2">phone</i>
+        <p class="bold">Phone</p>
+        <p>+254 748064710</p>
+      </div>
+      <div class="col s12 m4">
+        <i class="material-icons large pink-text text-lighten-2">access_time</i>
+        <p class="bold">Hours</p>
+        <p>Mon - Sat: 6:30 AM - 9:00 PM</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="page-footer pink lighten-3">
+    <div class="footer-copyright pink lighten-2">
+      <div class="container center-align">
+        © 2026 Rose Mary Bakery. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Materialize JS CDN and Custom Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
